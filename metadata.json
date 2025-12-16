@@ -1,0 +1,5 @@
+{
+  "name": "FloorPlan AI",
+  "description": "A professional mobile floor planning tool with Gemini Veo 3D rendering capabilities.",
+  "requestFramePermissions": []
+}
